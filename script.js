@@ -103,12 +103,12 @@
 })();
 
 /* CV download: ফাইল না থাকলে সুন্দর বার্তা (শুধু অনলাইনে চলে) */
-document.querySelectorAll('a[href$="Tabassum-Nisha-CV.pdf"]').forEach(function(a){
+document.querySelectorAll('a[href$="Era-Talukder-CV.pdf"]').forEach(function(a){
   a.addEventListener('click',function(e){
     if(!/^https?:$/.test(location.protocol)) return;
     e.preventDefault();
     fetch(a.href,{method:'HEAD'}).then(function(r){
-      if(r.ok){var l=document.createElement('a');l.href=a.href;l.download='Tabassum-Nisha-CV.pdf';document.body.appendChild(l);l.click();l.remove();}
+      if(r.ok){var l=document.createElement('a');l.href=a.href;l.download='Era-Talukder-CV.pdf';document.body.appendChild(l);l.click();l.remove();}
       else alert('CV শীঘ্রই যোগ করা হবে।');
     }).catch(function(){alert('CV শীঘ্রই যোগ করা হবে।');});
   });

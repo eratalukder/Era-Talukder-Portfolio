@@ -40,7 +40,7 @@ jobs:
             cp -rf /tmp/zx/. .
             rm -f -- "${zips[@]}"
             echo "Files placed:"
-            ls -la index.html styles.css script.js assets/Tabassum-Nisha-CV.pdf
+            ls -la index.html styles.css script.js assets/Era-Talukder-CV.pdf
           else
             echo "No ZIP found, using existing files"
           fi
